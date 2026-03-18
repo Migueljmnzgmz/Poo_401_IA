@@ -6,7 +6,6 @@ public class TarjetaCredito extends MetodoPago {
         super(monto);
     }
 
-
     @Override
     public void procesarPago() {
         System.out.println("Pon tus 16 digitos + los 3 numeros de atras:");
