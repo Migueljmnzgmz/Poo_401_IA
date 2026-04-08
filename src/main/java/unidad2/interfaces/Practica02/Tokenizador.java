@@ -1,4 +1,4 @@
-package unidad2.Practica02;
+package unidad2.interfaces.Practica02;
 
 public class Tokenizador {
 
